@@ -414,3 +414,156 @@ a{color:inherit;text-decoration:none}button{font:inherit}img,svg{max-width:100%}
     visibility: visible !important;
   }
 }
+
+
+/* CANERUSH desktop hero: use a stable editorial split, not implicit grid placement.
+   The bottle is independently positioned so it cannot collapse behind the headline. */
+@media (min-width: 761px) {
+  .hero {
+    display: block;
+    min-height: 760px;
+    height: min(920px, 100svh);
+    padding: 140px var(--gutter) 65px;
+  }
+
+  .hero-product {
+    position: absolute;
+    left: 3.5%;
+    top: 51%;
+    right: auto;
+    bottom: auto;
+    width: 44%;
+    height: min(700px, 78svh);
+    min-width: 0;
+    min-height: 0;
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    overflow: visible;
+    opacity: 1 !important;
+    visibility: visible !important;
+    z-index: 5;
+    transform: translateY(-50%);
+  }
+
+  .hero-product::before {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: min(38vw, 520px);
+    transform: translate(-50%, -50%);
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: radial-gradient(circle, #fffbd9e8 0%, #fff8a67a 48%, transparent 73%);
+    box-shadow: 0 0 120px 38px #fff7a866;
+    z-index: 0;
+  }
+
+  .hero-product-shadow {
+    position: absolute;
+    left: 50%;
+    bottom: 9%;
+    width: 48%;
+    transform: translateX(-50%);
+    z-index: 1;
+  }
+
+  .hero-bottle {
+    position: relative;
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    z-index: 2;
+    opacity: 1 !important;
+    visibility: visible !important;
+    filter: drop-shadow(24px 34px 28px #765d1e42);
+  }
+
+  .hero-bottle > .bottle {
+    display: flex !important;
+    width: 190px;
+    height: 480px;
+    transform: scale(1.22) !important;
+    transform-origin: center;
+    opacity: 1 !important;
+    visibility: visible !important;
+  }
+
+  .hero-sticker {
+    right: 13%;
+    bottom: 13%;
+    z-index: 4;
+  }
+
+  .hero-content {
+    position: absolute;
+    left: auto;
+    right: var(--gutter);
+    top: 51%;
+    width: min(47%, 760px);
+    max-width: none;
+    min-width: 0;
+    margin: 0;
+    transform: translateY(-43%);
+    z-index: 8;
+  }
+
+  .hero-title {
+    width: 100%;
+    max-width: none;
+    font-size: clamp(76px, 8.5vw, 148px);
+    line-height: .82;
+    letter-spacing: -.04em;
+  }
+
+  .hero-title .line {
+    white-space: nowrap;
+  }
+
+  .hero-copy {
+    font-size: 13px;
+    line-height: 1.85;
+  }
+
+  .hero-cane-left {
+    left: 34%;
+    bottom: -23%;
+    z-index: 2;
+    opacity: .16;
+  }
+
+  .hero-cane-right {
+    right: -3%;
+    top: 10%;
+    z-index: 2;
+    opacity: .13;
+  }
+}
+
+@media (min-width: 761px) and (max-width: 1100px) {
+  .hero-product {
+    left: 1%;
+    width: 43%;
+  }
+  .hero-bottle > .bottle {
+    transform: scale(1.02) !important;
+  }
+  .hero-content {
+    right: 4%;
+    width: 51%;
+  }
+  .hero-title {
+    font-size: clamp(68px, 8.2vw, 96px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-product::before {
+    animation: none !important;
+  }
+  .hero-bottle,
+  .hero-bottle > .bottle {
+    animation: none !important;
+  }
+}
