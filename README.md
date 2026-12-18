@@ -4,7 +4,7 @@ A cinematic, responsive concept website for CANERUSH, a premium modern sugarcane
 
 ## Stack
 - Next.js 15 / React 19 / TypeScript
-- GSAP + ScrollTrigger for entrance, parallax, pinned product storytelling and scroll transitions
+- GSAP + ScrollTrigger for entrance, parallax and the four-stage pinned bottle story
 - Lucide React icons
 
 ## Run locally
@@ -12,7 +12,6 @@ A cinematic, responsive concept website for CANERUSH, a premium modern sugarcane
 npm install
 npm run dev
 ```
-Open http://localhost:3000.
 
 ## Production build
 ```bash
@@ -20,29 +19,12 @@ npm run build
 npm start
 ```
 
-## Project structure
-```text
-canerush-site/
-├── app/
-│   ├── globals.css
-│   ├── layout.tsx
-│   └── page.tsx
-├── components/
-│   ├── BrandMark.tsx
-│   ├── Bottle.tsx
-│   ├── CaneStalk.tsx
-│   └── Site.tsx
-├── next.config.ts
-├── package.json
-└── tsconfig.json
-```
-
-## Reference direction translated into this concept
-- Golden-yellow opening with cane/bottle hero composition.
-- Floating hero bottle and parallax sugarcane.
-- Bright lime-green pinned product showcase with scroll-scrubbed bottle movement.
-- Cane-to-press-to-bottle visual sequence.
-- Large editorial type, bold colour transitions and branded closing frame.
+## Experience details
+- Clear-glass bottle treatment with rim highlights, reflections, condensation and a bottom-up liquid fill.
+- Four pinned scroll beats: empty bottle, cane arrival, stylized pressing with droplets, and juice pour / label / cap finish.
+- Reduced-motion support bypasses scroll animation and presents a filled, readable bottle.
+- Responsive navigation collapses to a menu at 1024px; semantic page headings and keyboard-operable links/buttons.
+- Product format and future flavour ideas are marked as concept specifications.
 
 ## Before public launch
-This is a visual brand concept. Confirm product formulation, packaging, FSSAI/licensing, claims, shelf-life, manufacturing and distribution details before presenting any product claims as factual. Replace the concept CSS bottle with approved product photography or a production-ready 3D model. Replace the placeholder contact email and add the client's approved contact/social links.
+This is a visual brand concept. Confirm product formulation, cold-press process, no-added-sugar claims, sourcing, FSSAI/licensing, shelf-life, manufacturing and distribution details before presenting product claims as factual. Replace the concept CSS bottle with approved product photography or a production-ready 3D model. The footer currently routes project enquiries to the SunPar Technologies contact email; replace this with an approved CANERUSH brand mailbox and official social profiles when available.

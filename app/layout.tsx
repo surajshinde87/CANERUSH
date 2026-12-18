@@ -2,10 +2,23 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "CANERUSH® — Squeeze the Goodness",
-  description: "A fresh take on sugarcane. Meet CANERUSH, a modern beverage brand concept.",
-  metadataBase: new URL("https://canerush.in"),
-  openGraph: { title: "CANERUSH® — Squeeze the Goodness", description: "Freshness has a new rush.", type: "website" }
+  metadataBase: new URL("https://canerush.vercel.app"),
+  title: "CANERUSH® — Sweet by Nature. Fresh by Rush.",
+  description: "Meet CANERUSH, a modern sugarcane beverage brand concept. Real cane, a fresh point of view and a little extra rush.",
+  alternates: { canonical: "/" },
+  openGraph: {
+    title: "CANERUSH® — Sweet by Nature. Fresh by Rush.",
+    description: "A fresh take on sugarcane. Discover the CANERUSH brand experience.",
+    url: "https://canerush.vercel.app/",
+    siteName: "CANERUSH",
+    type: "website"
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "CANERUSH® — Sweet by Nature. Fresh by Rush.",
+    description: "A fresh take on sugarcane. Discover the CANERUSH brand experience."
+  },
+  robots: { index: true, follow: true }
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
