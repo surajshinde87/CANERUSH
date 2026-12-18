@@ -18,14 +18,14 @@ export default function Site() {
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     if (reduce) return;
     const ctx = gsap.context(() => {
-      gsap.from(".hero-kicker,.hero-title .line > span,.hero-copy,.hero-cta", { y: 38, opacity: 0, duration: 1, stagger: .12, ease: "power4.out", delay: .15 });
+      gsap.to(".ambient-orb.orb-a", { x: 42, y: -34, scale: 1.18, duration: 7, repeat: -1, yoyo: true, ease: "sine.inOut" });\n      gsap.to(".ambient-orb.orb-b", { x: -35, y: 26, scale: .86, duration: 9, repeat: -1, yoyo: true, ease: "sine.inOut" });\n      gsap.from(".hero-kicker,.hero-title .line > span,.hero-copy,.hero-cta", { y: 38, opacity: 0, duration: 1, stagger: .12, ease: "power4.out", delay: .15 });
       gsap.from(".hero-bottle", { y: 100, rotate: 18, scale: .78, opacity: 0, duration: 1.35, ease: "power4.out", delay: .25 });
       gsap.to(".hero-cane-left", { y: -65, rotate: -12, ease: "none", scrollTrigger: { trigger: ".hero", start: "top top", end: "bottom top", scrub: 1 } });
       gsap.to(".hero-cane-right", { y: 85, rotate: 36, ease: "none", scrollTrigger: { trigger: ".hero", start: "top top", end: "bottom top", scrub: 1 } });
       gsap.from(".manifesto-title span", { yPercent: 110, opacity: 0, stagger: .12, duration: 1, ease: "power4.out", scrollTrigger: { trigger: ".manifesto", start: "top 65%" } });
       gsap.from(".manifesto-aside,.manifesto-stats > div", { y: 35, opacity: 0, stagger: .12, duration: .8, scrollTrigger: { trigger: ".manifesto", start: "top 60%" } });
 
-      const stage = gsap.timeline({
+      gsap.to(".stage-orbit", { rotation: 360, ease: "none", scrollTrigger: { trigger: ".product-stage", start: "top top", end: "+=260%", scrub: 1 } });\n      gsap.from(".process-visual", { scale: .94, opacity: 0, stagger: .12, duration: .9, ease: "power3.out", scrollTrigger: { trigger: ".process-grid", start: "top 85%" } });\n\n      const stage = gsap.timeline({
         defaults: { ease: "power2.inOut" },
         scrollTrigger: { trigger: ".product-stage", start: "top top", end: "+=260%", scrub: 1, pin: true, anticipatePin: 1 }
       });
@@ -72,7 +72,7 @@ export default function Site() {
     </header>
 
     <section className="hero" id="home" aria-labelledby="hero-heading">
-      <div className="hero-grain" aria-hidden="true"/>
+      <div className="ambient-field" aria-hidden="true"><i className="ambient-orb orb-a"/><i className="ambient-orb orb-b"/><i className="ambient-spark"/><i className="ambient-spark"/><i className="ambient-spark"/></div>\n      <div className="hero-grain" aria-hidden="true"/>
       <div className="hero-topline"><span>FRESHLY PRESSED. ALWAYS REAL.</span><span>EST. WITH A LITTLE EXTRA RUSH ↗</span></div>
       <CaneStalk className="hero-cane hero-cane-left"/><CaneStalk className="hero-cane hero-cane-right"/>
       <div className="hero-content">
@@ -96,7 +96,7 @@ export default function Site() {
     </section>
 
     <section className="product-stage" id="product" aria-label="The CANERUSH bottle, from clear glass to filled juice">
-      <div className="stage-top"><span>03 / THE MAIN CHARACTER</span><span>MEET YOUR NEW PLUS-ONE</span></div>
+      <div className="ambient-field" aria-hidden="true"><i className="ambient-orb orb-a"/><i className="ambient-orb orb-b"/><i className="ambient-spark"/><i className="ambient-spark"/><i className="ambient-spark"/></div>\n      <div className="stage-top"><span>03 / THE MAIN CHARACTER</span><span>MEET YOUR NEW PLUS-ONE</span></div>
       <div className="stage-orbit" aria-hidden="true"/>
       <div className="stage-cane-group" aria-hidden="true"><CaneStalk className="stage-cane stage-cane-left"/><CaneStalk className="stage-cane stage-cane-right"/></div>
       <div className="stage-press" aria-hidden="true"><div className="stage-press-beam"/><div className="stage-press-roller"/><div className="stage-press-base"/><span>FRESH PRESS</span></div>
@@ -127,7 +127,7 @@ export default function Site() {
       <p className="process-note">Brand concept imagery. Product formulation, sourcing, processing and packaging specifications to be confirmed.</p>
     </section>
 
-    <section className="final-cta" id="contact"><div className="final-top"><span>05 / YOUR NEXT FAVOURITE THING</span><span>GOOD DAYS START HERE</span></div><p className="eyebrow">READY WHEN YOU ARE.</p><h2 className="final-word">FEEL THE<br/><span>FRESHNESS.</span></h2><div className="final-bottom"><p>One little bottle.<br/>A whole lot of good energy.</p><a href={`mailto:${CONTACT_EMAIL}?subject=CANERUSH%20brand%20enquiry`} className="final-button">LET&apos;S MAKE IT FRESH <ArrowUpRight size={18}/></a></div><div className="final-cane-mark">✳</div></section>
+    <section className="final-cta" id="contact"><div className="ambient-field" aria-hidden="true"><i className="ambient-orb orb-a"/><i className="ambient-orb orb-b"/><i className="ambient-spark"/><i className="ambient-spark"/></div><div className="final-top"><span>05 / YOUR NEXT FAVOURITE THING</span><span>GOOD DAYS START HERE</span></div><p className="eyebrow">READY WHEN YOU ARE.</p><h2 className="final-word">FEEL THE<br/><span>FRESHNESS.</span></h2><div className="final-bottom"><p>One little bottle.<br/>A whole lot of good energy.</p><a href={`mailto:${CONTACT_EMAIL}?subject=CANERUSH%20brand%20enquiry`} className="final-button">LET&apos;S MAKE IT FRESH <ArrowUpRight size={18}/></a></div><div className="final-cane-mark">✳</div></section>
 
     <footer className="footer"><div className="footer-main"><BrandMark light/><p>SQUEEZE THE GOODNESS.<br/>KEEP THE GOOD GOING.</p><a href="#home" className="back-top">BACK TO TOP ↑</a></div>
       <div className="footer-contact"><a href={`mailto:${CONTACT_EMAIL}?subject=CANERUSH%20enquiry`}><Mail size={15}/> {CONTACT_EMAIL}</a><span>PROJECT &amp; BRAND ENQUIRIES</span></div>
