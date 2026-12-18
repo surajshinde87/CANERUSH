@@ -1,11 +1,10 @@
-# CANERUSH — Cinematic Brand Experience
+# CANERUSH — Brand Experience Website
 
-A responsive editorial website concept for CANERUSH, a modern sugarcane beverage brand. Designed as a premium portfolio experience by SunPar Technologies.
+A cinematic, responsive concept website for CANERUSH, a premium modern sugarcane beverage brand. Built as a SunPar Technologies portfolio showcase.
 
 ## Stack
-- Next.js 15, React 19 and TypeScript
-- GSAP + ScrollTrigger for the pinned bottle story, scroll transitions and ambient motion
-- CSS glass-bottle illustration, responsive layout and reduced-motion fallbacks
+- Next.js 15 / React 19 / TypeScript
+- GSAP + ScrollTrigger for entrance, parallax and pinned bottle storytelling
 - Lucide React icons
 
 ## Run locally
@@ -14,19 +13,18 @@ npm install
 npm run dev
 ```
 
-## Production
+## Production build
 ```bash
 npm run build
 npm start
 ```
 
 ## Experience
-- Yellow hero with expressive condensed typography, floating bottle, sugarcane accents and animated ambient light.
-- Deep-green editorial story section.
-- Scroll-pinned lime-green bottle sequence: clear empty glass, sugarcane arrival, stylized press and droplets, then a bottom-up juice fill with label and cap reveal.
-- Product format and future flavour concept cards, illustrated process panels and bold closing call-to-action.
-- Responsive navigation switches to a menu at 1024px.
-- Semantic headings, descriptive labels, reduced-motion support and high-contrast small text.
+- Responsive editorial hero with a visible glass bottle product focal point.
+- Four-stage pinned bottle story: clear bottle, cane arrival, pressing, and bottom-up juice fill.
+- Ambient light, subtle floating accents, and liquid motion.
+- Reduced-motion support and mobile-specific layout adjustments.
+- Direct SunPar Technologies portfolio link in the footer.
 
-## Before public launch
-This is a brand and product concept, not a verified product specification. Confirm formulation, cold-press process, no-added-sugar claims, sourcing, FSSAI/licensing, shelf-life, manufacturing and distribution before presenting claims as factual. Replace the CSS bottle illustration with approved product photography or a production 3D asset when available. The footer contact currently routes to SunPar Technologies; replace it with an approved CANERUSH mailbox and official social profiles when those exist.
+## Concept disclaimer
+This is a visual brand concept. Product formulation, cold-press process, no-added-sugar claims, sourcing, FSSAI/licensing, shelf-life, manufacturing and distribution details must be confirmed before being presented as factual. The footer email and social links should be replaced with approved CANERUSH brand contact details and official profiles when available.

@@ -21,7 +21,7 @@ export default function Site() {
       gsap.to(".ambient-orb.orb-a", { x: 42, y: -34, scale: 1.18, duration: 7, repeat: -1, yoyo: true, ease: "sine.inOut" });
       gsap.to(".ambient-orb.orb-b", { x: -35, y: 26, scale: .86, duration: 9, repeat: -1, yoyo: true, ease: "sine.inOut" });
       gsap.from(".hero-kicker,.hero-title .line > span,.hero-copy,.hero-cta", { y: 38, opacity: 0, duration: 1, stagger: .12, ease: "power4.out", delay: .15 });
-      gsap.from(".hero-bottle", { y: 100, rotate: 18, scale: .78, opacity: 0, duration: 1.35, ease: "power4.out", delay: .25 });
+      gsap.fromTo(".hero-bottle", { y: 38, rotate: 12, scale: .92 }, { y: 0, rotate: 7, scale: 1, duration: 1.2, ease: "power4.out", delay: .2, clearProps: "transform" });
       gsap.to(".hero-cane-left", { y: -65, rotate: -12, ease: "none", scrollTrigger: { trigger: ".hero", start: "top top", end: "bottom top", scrub: 1 } });
       gsap.to(".hero-cane-right", { y: 85, rotate: 36, ease: "none", scrollTrigger: { trigger: ".hero", start: "top top", end: "bottom top", scrub: 1 } });
       gsap.from(".manifesto-title span", { yPercent: 110, opacity: 0, stagger: .12, duration: 1, ease: "power4.out", scrollTrigger: { trigger: ".manifesto", start: "top 65%" } });
@@ -32,7 +32,7 @@ export default function Site() {
 
       const stage = gsap.timeline({
         defaults: { ease: "power2.inOut" },
-        scrollTrigger: { trigger: ".product-stage", start: "top top", end: "+=260%", scrub: 1, pin: true, anticipatePin: 1 }
+        scrollTrigger: { trigger: ".product-stage", start: "top top", end: "+=190%", scrub: 1, pin: true, anticipatePin: 1 }
       });
       stage
         .fromTo(".stage-bottle", { x: "34vw", y: 30, rotate: 15, scale: .78, opacity: 0 }, { x: 0, y: 0, rotate: -4, scale: 1, opacity: 1, duration: .2 }, 0)
@@ -139,7 +139,7 @@ export default function Site() {
     <footer className="footer"><div className="footer-main"><BrandMark light/><p>SQUEEZE THE GOODNESS.<br/>KEEP THE GOOD GOING.</p><a href="#home" className="back-top">BACK TO TOP ↑</a></div>
       <div className="footer-contact"><a href={`mailto:${CONTACT_EMAIL}?subject=CANERUSH%20enquiry`}><Mail size={15}/> {CONTACT_EMAIL}</a><span>PROJECT &amp; BRAND ENQUIRIES</span></div>
       <div className="footer-bottom"><span>© 2026 CANERUSH. BRAND CONCEPT.</span><span>MADE WITH A LITTLE EXTRA RUSH.</span><span className="footer-social"><a href="https://www.instagram.com/explore/tags/sugarcanejuice/" target="_blank" rel="noreferrer" aria-label="Explore sugarcane juice on Instagram"><Instagram size={15}/> INSTAGRAM</a><a href="https://www.linkedin.com/search/results/companies/?keywords=beverage" target="_blank" rel="noreferrer" aria-label="Explore beverage companies on LinkedIn"><Linkedin size={15}/> LINKEDIN</a></span></div>
-      <div className="credit">A DIGITAL BRAND EXPERIENCE BY <strong>SUNPAR TECHNOLOGIES</strong></div>
+      <div className="credit">A DIGITAL BRAND EXPERIENCE BY <a href="https://sunpartechnologies.vercel.app/" target="_blank" rel="noreferrer"><strong>SUNPAR TECHNOLOGIES ↗</strong></a></div>
     </footer>
   </main>;
 }
